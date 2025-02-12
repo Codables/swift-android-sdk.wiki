@@ -89,7 +89,7 @@ error: Error while searching for Xcode SDK: Unrecognized SDK type: Android.sdk
 error: could not create a Swift AST context
 ```
 
-The full sequence including output is shown here:
+The full sequence including typical output is shown here:
 
 ```sh
 /Library/Developer/Toolchains/swift-DEVELOPMENT-SNAPSHOT-2025-02-06-a.xctoolchain/usr/bin/lldb
