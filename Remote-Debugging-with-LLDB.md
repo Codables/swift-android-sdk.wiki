@@ -24,7 +24,7 @@ For Android the emulator or device where the executable being debugged runs is t
 For this example, our executable `hello` is pushed to the device at `/data/local/tmp`:
 
 ```sh
-swift build -sdk ...
+swift build --swift-sdk ...
 adb push .build/debug/hello /data/local/tmp
 # ... also push necessary shared libraries from the SDK/NDK
 ```
