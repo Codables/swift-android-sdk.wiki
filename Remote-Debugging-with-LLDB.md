@@ -191,9 +191,12 @@ Then set a breakpoint, hit `Start Debugging` from the Debug tab, and you should 
 ## Future Enhancements
 
 - Extend vscode-swift to support Android, or create a companion extension
-  - Configure the swift build to use the Android SDK
-  - Support pushing the built binary to the device
-  - Support attaching by pid
-- Figure out how to make the Swift repl work
-- Figure out how to get Android Studio to use `lldb` from the Swift toolchain
+- Configure the swift build config to use the Android SDK
+- Automatically create an appropriate launch config
+- Support pushing the built binary to the device
+- Support attaching by pid
+- Support launching apps vs standalone executables
+- Integrate with xctest/swift testing to debug tests
+- Make the Swift repl work
+- Get Android Studio to use `lldb` from the Swift toolchain
   - probably also teach Android Studio about swift, so it can load source, set breakpoints, etc.
