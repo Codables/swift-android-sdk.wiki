@@ -1,5 +1,3 @@
-# Remote Debugging with LLDB
-
 This guide explores how to debug Swift code running on Android from a remote host.
 A typical app developer will be running their code in an Android virtual or attached device and want to debug it from the host system, such as their macOS or Linux dev machine.
 There are a number of rough edges and manual processes involved but a tolerable level of functionality is available.
